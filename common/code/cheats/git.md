@@ -4,6 +4,12 @@
 git log --pretty=format: --name-only | sort | uniq -c | sort -rg | head -10
 ```
 
+# Most recently added files
+
+```bash
+git log --diff-filter=A --stat
+```
+
 # Find first commit of given code snippet
 
 ```bash

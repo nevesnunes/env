@@ -6,6 +6,12 @@
 - [GitHub \- garyttierney/intellij\-ghidra: An IntelliJ IDEA plugin for working on Ghidra Extensions\.](https://github.com/garyttierney/intellij-ghidra)
 - [GitHub \- HackOvert/GhidraSnippets: Python snippets for Ghidra&\#39;s Program and Decompiler APIs](https://github.com/HackOvert/GhidraSnippets)
 
+# enumerate language definitions
+
+```sh
+find ~/opt/ghidra_12.2_PUBLIC/Ghidra/Processors/ -iname '*ldefs' -exec xq -r 'if (.language_definitions.language | type) == "array" then .language_definitions.language[].["@id"] else .language_definitions.language.["@id"] end' {} \; | sort -u
+```
+
 # function ID (FID)
 
 - `Tools > Function ID > Populate FidDb from programs`

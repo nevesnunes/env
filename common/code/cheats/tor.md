@@ -2,6 +2,7 @@
 
 - configuration
     - ./Data/Tor/torrc
+    - disable `browser.download.start_downloads_in_tmp_dir`
 - default/home page
     - https://check.torproject.org/
 - onion address format

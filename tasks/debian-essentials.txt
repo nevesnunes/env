@@ -35,7 +35,7 @@ make
 nasm
 ncal
 ninja-build
-openjdk-21-jdk
+openjdk-25-jdk
 p7zip-full
 picocom
 pkg-config
