@@ -131,6 +131,7 @@ javascript:void(window.open('https://web.archive.org/web/*/'+location.href.repla
 ### social networks
 
 - [WhatsMyName Web](https://whatsmyname.app/)
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 - [maltego-teeth](https://tools.kali.org/information-gathering/maltego-teeth)
 - [GitHub \- qeeqbox/social\-analyzer: API, CLI &amp; Web App for analyzing &amp; finding a person&\#39;s profile across 350\+ social media websites \(Detections are updated regularly\)](https://github.com/qeeqbox/social-analyzer)
 - [GitHub \- sherlock\-project/sherlock: 🔎 Hunt down social media accounts by username across social networks](https://github.com/sherlock-project/sherlock)
